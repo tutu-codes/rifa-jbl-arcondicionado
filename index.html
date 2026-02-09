@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Ajude o Artur a Estudar com Conforto</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800;900&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+  background: #0b0b0b;
+  color: #ffffff;
+}
+
+/* HERO */
+.hero {
+  padding: 80px 20px;
+  text-align: center;
+  background: radial-gradient(circle at top, #1a1a1a, #000);
+}
+
+.hero h1 {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 900;
+  line-height: 1.1;
+  margin-bottom: 25px;
+}
+
+.hero h1 span {
+  color: #ffd400;
+}
+
+.hero p {
+  font-size: 1.3rem;
+  max-width: 900px;
+  margin: auto;
+  color: #dddddd;
+}
+
+/* SECTIONS */
+section {
+  padding: 80px 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 50px;
+  align-items: center;
+}
+
+h2 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+p {
+  font-size: 1.15rem;
+  line-height: 1.7;
+  color: #e0e0e0;
+}
+
+.highlight {
+  color: #ffd400;
+  font-weight: 800;
+}
+
+img {
+  width: 100%;
+  border-radius: 16px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.6);
+}
+
+/* PRIZE SECTION */
+.prize {
+  background: #ffd400;
+  color: #000;
+  border-radius: 24px;
+  padding: 60px 40px;
+}
+
+.prize h2 {
+  color: #000;
+}
+
+.prize p {
+  color: #222;
+}
+
+/* HOW IT WORKS */
+.steps {
+  background: #111;
+  border-radius: 24px;
+  padding: 50px 40px;
+}
+
+.steps ul {
+  list-style: none;
+  padding: 0;
+}
+
+.steps li {
+  font-size: 1.3rem;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.steps li::before {
+  content: "✔ ";
+  color: #ffd400;
+  font-weight: 900;
+}
+
+/* CTA */
+.cta {
+  text-align: center;
+  background: linear-gradient(135deg, #ffd400, #ffae00);
+  color: #000;
+  padding: 80px 30px;
+  border-radius: 30px;
+  margin-top: 80px;
+}
+
+.cta h2 {
+  font-size: clamp(2.2rem, 5vw, 3.5rem);
+  font-weight: 900;
+}
+
+.cta p {
+  font-size: 1.3rem;
+  max-width: 800px;
+  margin: 30px auto;
+  color: #111;
+}
+
+.cta a {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 22px 50px;
+  background: #000;
+  color: #ffd400;
+  font-size: 1.4rem;
+  font-weight: 900;
+  border-radius: 60px;
+  text-decoration: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cta a:hover {
+  transform: scale(1.05);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.4);
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 40px 20px;
+  color: #888;
+  font-size: 0.9rem;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <h1>
+    Sua ajuda pode transformar<br>
+    o <span>futuro de alguém</span>
+  </h1>
+  <p>
+    Participe da rifa de uma <strong>JBL GO 4</strong> e ajude o Artur a montar
+    um quarto de estudos confortável, silencioso e digno para estudar melhor.
+  </p>
+</div>
+
+<!-- STORY -->
+<section class="grid">
+  <div>
+    <h2>Isso não é só uma rifa</h2>
+    <p>
+      Estudar com calor, desconforto e falta de estrutura cansa,
+      tira o foco e desanima.
+    </p>
+    <p>
+      O <span class="highlight">Artur está montando seu quarto de estudos</span>
+      e precisa de um ar-condicionado para conseguir estudar com qualidade,
+      principalmente nos dias mais quentes.
+    </p>
+    <p>
+      Cada cota comprada é um passo real para esse sonho sair do papel.
+    </p>
+  </div>
+
+  <img src="https://i.imgur.com/DSRUJaw.jpg" alt="Artur com calor">
+</section>
+
+<!-- PRIZE -->
+<section class="prize grid">
+  <img src="https://i.imgur.com/ZKHl2PH.png" alt="JBL GO 4"> 
+
+  <div>
+    <h2>🎁 Concorra a uma JBL GO 4</h2>
+    <p>
+      Uma caixa de som potente, portátil e perfeita para qualquer momento.
+    </p>
+    <p>
+      Mas o maior prêmio aqui é saber que você ajudou alguém
+      a estudar com mais conforto e dignidade.
+    </p>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="steps grid">
+  <div>
+    <h2>Como funciona</h2>
+    <ul>
+      <li>Cada cota custa <strong>R$ 10,00</strong></li>
+      <li>Serão apenas <strong>250 cotas</strong></li>
+      <li>Sorteio quando todas forem vendidas</li>
+      <li>Valor usado para comprar o ar-condicionado</li>
+    </ul>
+  </div>
+
+  <img src="https://i.imgur.com/mA0M6rv.jpeg" alt="Estudo confortável">
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <h2>Faça parte desse sonho agora</h2>
+  <p>
+    Mesmo que você não ganhe o sorteio,
+    sua ajuda já terá feito a diferença.
+  </p>
+
+  <!-- 🔗 TROQUE PELO LINK DO CHECKOUT -->
+  <a href="https://SEU-LINK-DE-CHECKOUT-AQUI" target="_blank">
+    QUERO AJUDAR O ARTUR E PARTICIPAR
+  </a>
+</section>
+
+<footer>
+  © 2026 • Rifa solidária • Projeto pessoal do Artur
+</footer>
+
+</body>
+</html>
